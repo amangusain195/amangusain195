@@ -18,18 +18,17 @@
 
 ## 🚀 About Me
 
-I'm a motivated **Digital Marketing professional** based in **Dehradun, Uttarakhand**, with a Bachelor of Arts degree and a strong interest in SEO, content, social media and website management.
+I'm a motivated Digital Marketing professional based in Dehradun, Uttarakhand, with a Bachelor of Arts degree and a strong interest in SEO, content marketing, social media, and website optimization.
 
-I enjoy learning digital marketing tools and applying them to real-world projects. I'm currently focused on building my practical skills and growing as a Digital Marketing professional.
+Currently, I'm working as an **SEO Intern at Vigyapnam (November 2026 – Present)**, where I'm developing my practical SEO skills and learning strategies to improve website visibility and organic search performance.
 
-* 🎓 Bachelor of Arts (B.A.) – PG College, Kotdwar | 2025
-* 📍 Dehradun, Uttarakhand
-* 💼 Digital Marketing Intern
-* 🔍 Interested in SEO, Content Marketing & Social Media Marketing
-* 📈 Learning website optimization and digital marketing analytics
-* 💡 Quick learner with a positive and responsible attitude
-* 🌐 Interested in building and managing websites and digital projects
+I enjoy working on real-world projects, researching keywords, optimizing website content, and exploring new digital marketing tools.
 
+- 🎓 Bachelor of Arts (B.A.) – PG College, Kotdwar | 2025
+- 📍 Dehradun, Uttarakhand
+- 💼 SEO Intern at Vigyapnam | November 2026 – Present
+- 🔍 Interested in SEO, Keyword Research & Website Optimization
+- 🚀 Focused on continuous learning and professional growth
 ---
 
 ## 💻 Digital Marketing Skills
